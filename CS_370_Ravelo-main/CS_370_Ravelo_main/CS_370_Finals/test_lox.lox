@@ -1,0 +1,21 @@
+print 1 + 2;
+var a = 3;
+print a;
+
+fun fib(n) {
+  if (n <= 1) return n;
+  return fib(n - 1) + fib(n - 2);
+}
+print fib(5);
+
+fun makeCounter() {
+  var i = 0;
+  fun inner() {
+    i = i + 1;
+    return i;
+  }
+  return inner;
+}
+var c = makeCounter();
+print c();
+print c();
